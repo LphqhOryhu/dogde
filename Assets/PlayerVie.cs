@@ -27,6 +27,11 @@ public class PlayerVie : MonoBehaviour
             if (vieActuelle <= 0)
             {
                 Debug.Log("Game Over");
+
+                if (GameOverManager.instance != null)
+                {
+                    GameOverManager.instance.AfficherGameOver();
+                }
             }
         }
     }

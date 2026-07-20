@@ -30,8 +30,7 @@ public class ScoreManager : MonoBehaviour
 
         if (texteScore != null)
         {
-            texteScore.text = "Score : " + Mathf.Floor(score).ToString()
-                + "\nMultiplicateur : x" + (pointsParSeconde / pointsBase).ToString("F1");
+            texteScore.text = "Score : " + Mathf.Floor(score).ToString();
         }
     }
 
